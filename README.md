@@ -1,7 +1,7 @@
 # Interactive Rating Component
 
-## Live Demo
-coming soon
+## Live Demo :
+https://khalilseyedi.github.io/interactive-rating-component/
 
 A responsive interactive rating component built as a Frontend Mentor challenge using HTML, Tailwind CSS, and JavaScript.
 
